@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/ConQue/ConQue.iml" filepath="$PROJECT_DIR$/ConQue/ConQue.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/DSA Alpha Files.iml" filepath="$PROJECT_DIR$/.idea/DSA Alpha Files.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Functions/Functions.iml" filepath="$PROJECT_DIR$/Functions/Functions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Loops/Loops.iml" filepath="$PROJECT_DIR$/Loops/Loops.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Patterns P1/Patterns P1.iml" filepath="$PROJECT_DIR$/Patterns P1/Patterns P1.iml" />
+    </modules>
+  </component>
+</project>
